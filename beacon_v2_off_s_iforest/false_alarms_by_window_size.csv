@@ -1,0 +1,4 @@
+win_days,test_days,false_alert_windows,false_alarms_per_day
+1,25.0,925,37.0
+7,19.0,1032,54.31578947368421
+21,5.0,216,43.2
