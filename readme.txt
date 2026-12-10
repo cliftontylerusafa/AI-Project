@@ -1,8 +1,8 @@
 Contents:
 Jupyter notebook with python code implementation
-.parquet data file containing network traffic in the form of SiLK netflow
-.parquet data file containing injected beaconing traffic, which the algorithm is trying to find
-.parquet data file describing the timing windows used, from 1 day to 21 days
+features.parquet data file containing network traffic in the form of SiLK netflow
+truth.parquet data file containing injected beaconing traffic, which the algorithm is trying to find
+window.parquet data file describing the timing windows used, from 1 day to 21 days
 
 Instructions:
 Load the notebook and data files into your preferred environment. Install packages in cell 1, then
