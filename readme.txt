@@ -24,13 +24,13 @@ real network data with synthetic beaconing injections, intended to simulate a re
 Using hyperparameters in cell one of the notebook, the algorithm is highly customizable to changing requirements. In its default operating state, it is optimized for high precision and detection rate,
 allowing a team of analysts to look into a focused list of the most suspicious connections.
 
-Clifton - Did the majority of the research, implemented data collection, overall algorithm implementation
+Clifton - Did the majority of the research, implemented data collection and overall algorithm implementation
 
-Bonilla - Assisted with research, helped with bug fixing, assisted in tuning the model and preparing
+Bonilla - Assisted with research and bug fixing, assisted in tuning the model and prepared
 visual results for presentation
 
 Wong - Worked on code implementation and bug fixes, helped load more beaconing scenarios for testing,
-conducted clean-up to ensure the project was ready for presentation
+conducted clean-up to ensure the project was ready for presentation, wrote most of technical write-up
 
 Documentation: Coded in collaboration with ChatGPT, and Yilmaz et al. article (cited in notebook)
 provided basis for model implementation.
