@@ -15,6 +15,7 @@ N_ESTIMATORS - Number of decision trees
 MAX_SAMPLES - Samples in each tree
 SEED - Random seed to be used
 N_BOOT - Number of bootstrap samples for detection rate
+CONTAMINATION - Expected proportion of test cases
 
 Current Progress:
 This is a full standalone implementation of an Isolation Forest algorithm that utilizes a CV-Gate
